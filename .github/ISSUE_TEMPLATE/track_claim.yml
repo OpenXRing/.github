@@ -1,0 +1,32 @@
+name: 4 列看板新模块认领（防撞车）
+description: 准备投入半天以上开发跨系统通用工具、文档或底层驱动前，先在此挂名认领
+title: "[Claim] "
+labels: ["track-claim"]
+body:
+  - type: input
+    id: scope
+    attributes:
+      label: 计划负责的模块 / 外设 / 工具
+      placeholder: 例如：MT6639 蓝牙 UART3 H4 初始化文档对齐 / Mali G925 MMU 勘误汇总
+    validations:
+      required: true
+  - type: dropdown
+    id: os_origin
+    attributes:
+      label: 主要发起 OS 轨道
+      options:
+        - "跨系统共享底座 (OpenXRing)"
+        - "HMOS / OHOS (PaeoniaOS)"
+        - "原生 iOS 27 (Lw5959)"
+        - "macOS / iPadOS (UniXNU)"
+        - "Windows on ARM64"
+        - "Linux / Android / Recovery"
+    validations:
+      required: true
+  - type: textarea
+    id: plan
+    attributes:
+      label: 预期产出与可复用接口
+      placeholder: 简述预计产出物、涉及仓库及预计验真方式（离线单测 / 真机验证）
+    validations:
+      required: true

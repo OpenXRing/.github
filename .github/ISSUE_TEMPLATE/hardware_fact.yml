@@ -1,0 +1,38 @@
+name: 硬件真相 / 踩坑负结果沉淀
+description: 记录跨系统通用的 XRING O1 实测硬件结论或失败死路，避免其他 OS 轨重复踩坑
+title: "[HW-Fact] "
+labels: ["hardware-fact"]
+body:
+  - type: dropdown
+    id: devices
+    attributes:
+      label: 适用机型
+      options:
+        - "全部三机型 (dijun / jinghu / violin)"
+        - "dijun (小米 15S Pro)"
+        - "jinghu (小米平板 7 Ultra)"
+        - "violin (小米平板 7S Pro)"
+    validations:
+      required: true
+  - type: dropdown
+    id: verification
+    attributes:
+      label: 证据级别
+      options:
+        - "hardware-verified (实机验证通过)"
+        - "host-verified (仅离线逆向/编译/单测)"
+        - "negative-result (实机证实此路不通 / 踩坑避雷)"
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: 核心结论（寄存器 / 内存 / 时序 / 坑点）
+      placeholder: 请写清物理地址、寄存器偏移、引脚号、预期与实测现象，以及可核验的来源（原厂 DTB / 公开驱动仓提交号 / 实机日志）
+    validations:
+      required: true
+  - type: input
+    id: source_ref
+    attributes:
+      label: 原始出处与协议（如有）
+      placeholder: 例如：公开仓库 URL + commit SHA + 原许可证

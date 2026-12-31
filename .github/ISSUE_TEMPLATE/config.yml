@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 查阅 5 大 OS 自治轨道外部仓库
+    url: https://github.com/OpenXRing/xring-o1-hub
+    about: 具体某一个操作系统（HMOS / iOS / macOS / WoA / Linux）的专属 Bug 请直接前往对应上游仓库提交。
+  - name: 查阅跨 OS 硬件真相库
+    url: https://github.com/OpenXRing/xring-o1-docs
+    about: 提问前先查是否已有现成寄存器/内存映射/外设踩坑记录。
