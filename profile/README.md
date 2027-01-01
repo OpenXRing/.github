@@ -6,7 +6,7 @@
 
 > 面向小米玄戒 **XRING O1** 平台（`dijun` 小米 15S Pro / `jinghu` 小米平板 7 Ultra / `violin` 小米平板 7S Pro）的 **硬件中立跨系统协作组织**。
 
-**定位原则**：`OpenXRing` 只收纳跨系统通用的共享底座（硬件真相文档、生态总目录与看板、轻量校验脚本，以及按作者意愿共建的 UEFI / Linux 通用硬件层），**上层 5 条操作系统轨道各自原位自治，不强行搬仓**。
+**定位原则**：`OpenXRing` 只收纳跨系统通用的共享底座（硬件真相文档、生态总目录与看板、轻量校验脚本、远程 MCP 实时协同，以及按作者意愿共建的 UEFI / Linux 通用硬件层），**上层 5 条操作系统轨道各自原位自治，不强行搬仓**。
 
 ---
 
@@ -16,6 +16,7 @@
 | :--- | :--- | :--- |
 | **[`OpenXRing/xring-o1-hub`](https://github.com/OpenXRing/xring-o1-hub)** | 全玄戒 3 机型 x 5 OS 生态总目录、兼容矩阵、4 列异步看板与轻量门禁脚本 | 查仓库归属、看谁在做什么、复用 CI 检查脚本 |
 | **[`OpenXRing/xring-o1-docs`](https://github.com/OpenXRing/xring-o1-docs)** | 跨系统实证硬件真相库（防砖红线、内存/GPT、寄存器/FF-A、外设坑点） | 查真机实测结论与踩坑记录 |
+| **[`OpenXRing/xring-o1-mcp`](https://github.com/OpenXRing/xring-o1-mcp)** | 远程 Streamable HTTP MCP 服务端（Cloudflare Workers + D1/FTS5 + GitHub Webhook/ETag 同步） | 开发时在各家 AI 客户端实时查动态、查坑点、防撞车与一句话播报 |
 
 ---
 
